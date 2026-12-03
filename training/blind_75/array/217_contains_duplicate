@@ -1,0 +1,17 @@
+def containsDuplicate(nums):
+    """
+    :type nums: List[int]
+    :rtype: bool
+    """
+    visitList = {}
+    for num in nums:
+        print("this is num", num)
+        if num in visitList:
+            return True
+        visitList[num] = True
+    return False
+
+
+nums = [1, 2, 3, 11]
+answer = containsDuplicate(nums)
+print("this is answer>>", answer)
